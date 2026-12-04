@@ -13,6 +13,7 @@ gallery:
 - assets/images/character_images/progenies/brielle/Brielle_casual_again.webp
 - assets/images/character_images/progenies/brielle/Brielle_ARMPIT.webp
 - assets/images/character_images/progenies/brielle/brielle_cold.webp
+- assets/images/character_images/progenies/brielle/brielle_in_overalls.webp
 - assets/images/character_images/progenies/brielle/brielle_chilling.webp
 - assets/images/character_images/progenies/brielle/Brielle.webp
 - assets/images/character_images/progenies/brielle/brielleeyeay.webp
