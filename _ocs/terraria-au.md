@@ -16,6 +16,7 @@ order: 55.0
 gallery:
 - assets/images/character_images/misc/terraria-au/TerrariaPendulumTerms.webp
 - assets/images/character_images/misc/terraria-au/Map_closeup.webp
+- assets/images/character_images/misc/terraria-au/Legate_and_skull.webp
 - assets/images/character_images/misc/terraria-au/Terrarian_and_crepes.webp
 - assets/images/character_images/misc/terraria-au/Lucille_job.webp
 - assets/images/character_images/misc/terraria-au/Move_and_never_stop_moving.webp
